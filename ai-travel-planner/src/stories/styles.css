@@ -1,0 +1,83 @@
+.stories-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.stories-hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.stories-hero h1 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.stories-hero p {
+  color: #666;
+  margin-top: 10px;
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.story-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  color: black;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.story-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.story-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.story-content {
+  padding: 18px;
+}
+
+.story-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.story-location {
+  color: #777;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.story-description {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.story-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+  font-size: 13px;
+}
+
+.publish-btn {
+  background: #1fa2da;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
