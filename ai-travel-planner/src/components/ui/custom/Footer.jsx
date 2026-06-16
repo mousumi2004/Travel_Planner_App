@@ -13,27 +13,27 @@ function Footer({ footerRef }) {
     {
       name: "GitHub",
       icon: <AiFillGithub />,
-      link: "https://github.com/Suryasnata1404",
+      link: "https://github.com/mousumi2004",
     },
     {
       name: "LinkedIn",
       icon: <AiFillLinkedin />,
-      link: "https://www.linkedin.com/in/suryasnata-mohapatra-850647284/",
+      link: "https://github.com/mousumi2004",
     },
     {
       name: "Instagram",
       icon: <AiFillInstagram />,
-      link: "https://instagram.com/suryasnata.mohapatra",
+      link: "https://github.com/mousumi2004",
     },
     {
       name: "Mail",
       icon: <AiFillMail />,
-      link: "mailto:suryasnata2004@gmail.com",
+      link: "mailto:swainmousumi86@gmail.com",
     },
     {
       name: "Twitter",
       icon: <AiFillTwitterCircle />,
-      link: "https://twitter.com/suryasnata2004",
+      link: "https://github.com/mousumi2004",
     },
   ];
 
